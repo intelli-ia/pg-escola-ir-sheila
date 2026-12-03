@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Botao } from "@/components/ui/Botao";
 import { Reveal } from "@/components/ui/Reveal";
-import { whatsapp } from "@/lib/site";
+import { matricula } from "@/lib/site";
 
 export default function CtaMatricula() {
   return (
@@ -29,7 +29,7 @@ export default function CtaMatricula() {
             Fale com nossa equipe pelo WhatsApp, conheça os cursos, os horários e os requisitos, e garanta sua vaga.
           </p>
           <div className="mt-10 flex justify-center">
-            <Botao href={whatsapp} variante="branco">
+            <Botao href={matricula} variante="branco">
               Faça sua Matrícula
             </Botao>
           </div>

@@ -17,6 +17,9 @@ export const redes = {
 /** Portal do aluno (Sponte Educacional). */
 export const portalAluno = "https://portal.sponteeducacional.net.br/default.aspx?CID=489572";
 
+/** Matrícula online (Sponte Educacional). */
+export const matricula = "https://portal.sponteeducacional.net.br/RematriculaWebNova.aspx?cid=489572";
+
 const wa = (texto: string) =>
   `https://wa.me/${site.whatsappNumero}?text=${encodeURIComponent(texto)}`;
 
