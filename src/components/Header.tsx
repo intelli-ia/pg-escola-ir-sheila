@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { GraduationCap, Menu, X } from "lucide-react";
 import { Botao } from "@/components/ui/Botao";
 import { Marca } from "@/components/ui/Marca";
-import { navegacao, navegacaoMobile, portalAluno, whatsapp } from "@/lib/site";
+import { navegacao, navegacaoMobile, portalAluno, matricula } from "@/lib/site";
 
 export default function Header() {
   const [rolou, setRolou] = useState(false);
@@ -54,7 +54,7 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-3">
-            <Botao href={whatsapp} tamanho="sm" variante={rolou ? "verde" : "branco"} className="hidden sm:inline-flex">
+            <Botao href={matricula} tamanho="sm" variante={rolou ? "verde" : "branco"} className="hidden sm:inline-flex">
               Faça sua Matrícula
             </Botao>
             <a
@@ -119,7 +119,7 @@ export default function Header() {
                 ))}
               </nav>
 
-              <Botao href={whatsapp} variante="branco" className="w-full">
+              <Botao href={matricula} variante="branco" className="w-full">
                 Faça sua Matrícula
               </Botao>
               <a

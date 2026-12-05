@@ -7,7 +7,7 @@ import CtaMatricula from "@/components/CtaMatricula";
 import { Botao } from "@/components/ui/Botao";
 import { Reveal } from "@/components/ui/Reveal";
 import { caminhoDaNoticia, noticiaPorSlug, noticias } from "@/lib/noticias";
-import { site, whatsapp } from "@/lib/site";
+import { site, matricula } from "@/lib/site";
 
 /** Largura de cada foto da galeria conforme a quantidade (gap de 1.25rem no desktop). */
 function larguraGaleria(total: number) {
@@ -111,7 +111,7 @@ export default async function NoticiaPage({ params }: Props) {
           </ul>
 
           <div className="mt-14 flex flex-wrap items-center justify-center gap-3">
-            <Botao href={whatsapp}>Quero me matricular</Botao>
+            <Botao href={matricula}>Quero me matricular</Botao>
           </div>
         </div>
       </article>

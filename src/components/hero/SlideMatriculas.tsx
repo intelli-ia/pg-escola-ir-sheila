@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Botao } from "@/components/ui/Botao";
-import { site, whatsapp } from "@/lib/site";
+import { site, matricula } from "@/lib/site";
 
 /** Slide 2: fundo escuro, selo vermelho de destaque e foto em moldura arredondada com cartão de número. */
 export default function SlideMatriculas() {
@@ -22,7 +22,7 @@ export default function SlideMatriculas() {
             Cursos técnicos, qualificação e especialização em {site.cidade}, com turmas durante a semana ou aos sábados.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3 sm:mt-9 lg:justify-start">
-            <Botao href={whatsapp} variante="branco" className="max-sm:px-5 max-sm:py-3 max-sm:text-sm">
+            <Botao href={matricula} variante="branco" className="max-sm:px-5 max-sm:py-3 max-sm:text-sm">
               Faça sua Matrícula
             </Botao>
             <Botao href="#cursos" variante="contorno" externo={false} className="max-sm:px-5 max-sm:py-3 max-sm:text-sm">

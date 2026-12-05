@@ -1,7 +1,7 @@
 import { Botao } from "@/components/ui/Botao";
 import { IconeWhatsApp } from "@/components/ui/Icones";
 import { Reveal } from "@/components/ui/Reveal";
-import { site, whatsapp } from "@/lib/site";
+import { site, whatsapp, matricula } from "@/lib/site";
 
 const mapa =
   "https://www.google.com/maps?q=Avenida+Garcia+d%27%C3%81vila+276+Dias+d%27%C3%81vila+BA+42850-000&output=embed";
@@ -31,7 +31,7 @@ export default function Localizacao() {
                   </a>
                 </div>
               </div>
-              <Botao href={whatsapp} className="w-full sm:w-fit">
+              <Botao href={matricula} className="w-full sm:w-fit">
                 Faça sua Matrícula
               </Botao>
             </div>

@@ -4,7 +4,7 @@ import { Botao } from "@/components/ui/Botao";
 import { IconeInstagram, IconeWhatsApp } from "@/components/ui/Icones";
 import { Marca } from "@/components/ui/Marca";
 import { caminhoDoCurso, cursos } from "@/lib/cursos";
-import { redes, site, whatsapp } from "@/lib/site";
+import { redes, site, whatsapp, matricula } from "@/lib/site";
 
 const secoes = [
   { href: "/#cursos", rotulo: "Cursos" },
@@ -90,7 +90,7 @@ export default function Footer() {
               </a>
             </p>
           </address>
-          <Botao href={whatsapp} tamanho="sm" variante="branco" className="mt-6">
+          <Botao href={matricula} tamanho="sm" variante="branco" className="mt-6">
             Faça sua Matrícula
           </Botao>
         </div>
