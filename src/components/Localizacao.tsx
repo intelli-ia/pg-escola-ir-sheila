@@ -32,7 +32,7 @@ export default function Localizacao() {
                 </div>
               </div>
               <Botao href={matricula} className="w-full sm:w-fit">
-                Faça sua Matrícula
+                Faça sua Pré-matrícula
               </Botao>
             </div>
 

@@ -23,7 +23,7 @@ export default function SlideMatriculas() {
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3 sm:mt-9 lg:justify-start">
             <Botao href={matricula} variante="branco" className="max-sm:px-5 max-sm:py-3 max-sm:text-sm">
-              Faça sua Matrícula
+              Faça sua Pré-matrícula
             </Botao>
             <Botao href="#cursos" variante="contorno" externo={false} className="max-sm:px-5 max-sm:py-3 max-sm:text-sm">
               Ver os cursos

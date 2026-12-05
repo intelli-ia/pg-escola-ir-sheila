@@ -91,7 +91,7 @@ export default function Footer() {
             </p>
           </address>
           <Botao href={matricula} tamanho="sm" variante="branco" className="mt-6">
-            Faça sua Matrícula
+            Faça sua Pré-matrícula
           </Botao>
         </div>
       </div>

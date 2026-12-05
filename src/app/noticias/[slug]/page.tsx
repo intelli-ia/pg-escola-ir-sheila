@@ -111,7 +111,7 @@ export default async function NoticiaPage({ params }: Props) {
           </ul>
 
           <div className="mt-14 flex flex-wrap items-center justify-center gap-3">
-            <Botao href={matricula}>Quero me matricular</Botao>
+            <Botao href={matricula}>Quero fazer minha pré-matrícula</Botao>
           </div>
         </div>
       </article>

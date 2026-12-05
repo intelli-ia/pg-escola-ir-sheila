@@ -30,7 +30,7 @@ export default function CtaMatricula() {
           </p>
           <div className="mt-10 flex justify-center">
             <Botao href={matricula} variante="branco">
-              Faça sua Matrícula
+              Faça sua Pré-matrícula
             </Botao>
           </div>
         </Reveal>

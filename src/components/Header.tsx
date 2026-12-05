@@ -55,7 +55,7 @@ export default function Header() {
 
           <div className="flex items-center gap-3">
             <Botao href={matricula} tamanho="sm" variante={rolou ? "verde" : "branco"} className="hidden sm:inline-flex">
-              Faça sua Matrícula
+              Faça sua Pré-matrícula
             </Botao>
             <a
               href={portalAluno}
@@ -120,7 +120,7 @@ export default function Header() {
               </nav>
 
               <Botao href={matricula} variante="branco" className="w-full">
-                Faça sua Matrícula
+                Faça sua Pré-matrícula
               </Botao>
               <a
                 href={portalAluno}

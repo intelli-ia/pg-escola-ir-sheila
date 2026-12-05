@@ -39,7 +39,7 @@ export default function CursoHero({ curso, imagem }: { curso: Curso; imagem?: st
           <p className="mt-6 max-w-[34rem] text-base leading-relaxed text-white/80 md:text-lg">{curso.resumo}</p>
 
           <div className="mt-10 flex flex-wrap gap-3">
-            <Botao href={matricula}>Quero me matricular</Botao>
+            <Botao href={matricula}>Quero fazer minha pré-matrícula</Botao>
             <Botao href="/#cursos" variante="contorno" externo={false}>
               Ver todos os cursos
             </Botao>
